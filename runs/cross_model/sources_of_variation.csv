@@ -1,0 +1,8 @@
+,run-to-run,prompt variant,few-shot examples,model,human coders
+moral_rhetoric,,0.834,0.795,0.649,0.595
+care,,0.866,0.866,0.759,0.675
+fairness,,0.832,0.783,0.616,0.505
+loyalty,,0.766,0.749,0.475,0.46
+authority,,0.783,0.729,0.59,0.412
+sanctity,,0.754,0.734,0.459,0.357
+foundations (mean),,0.8,0.772,0.58,0.482

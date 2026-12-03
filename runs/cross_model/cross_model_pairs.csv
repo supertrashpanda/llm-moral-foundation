@@ -1,0 +1,7 @@
+pair,moral_rhetoric,care,fairness,loyalty,authority,sanctity,foundations (mean)
+gpt-6-luna – Claude Haiku 5.5,0.684,0.744,0.597,0.581,0.611,0.458,0.598
+gpt-6-luna – Gemma-4-31B-it,0.711,0.753,0.725,0.686,0.72,0.613,0.699
+gpt-6-luna – Qwen2.5-32B-Instruct,0.671,0.662,0.565,0.276,0.544,0.458,0.501
+Claude Haiku 5.5 – Gemma-4-31B-it,0.561,0.821,0.644,0.536,0.611,0.505,0.623
+Claude Haiku 5.5 – Qwen2.5-32B-Instruct,0.505,0.767,0.533,0.28,0.486,0.336,0.48
+Gemma-4-31B-it – Qwen2.5-32B-Instruct,0.761,0.808,0.63,0.492,0.569,0.388,0.578

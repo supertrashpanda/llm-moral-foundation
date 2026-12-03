@@ -1,0 +1,10 @@
+condition,moral_rhetoric,care,fairness,loyalty,authority,sanctity,foundations (mean)
+main x 0-shot (baseline),0,0,0,0,0,0,0
+main x 2-shot,1,0,0,1,2,0,1
+main x 5-shot,2,1,0,1,1,0,1
+paraphrase x 0-shot,1,0,0,0,0,1,0
+paraphrase x 2-shot,0,1,0,1,2,0,2
+paraphrase x 5-shot,2,1,0,1,1,0,1
+reverse x 0-shot,0,1,0,1,0,0,1
+reverse x 2-shot,0,1,0,3,0,0,1
+reverse x 5-shot,0,2,0,2,1,0,1
