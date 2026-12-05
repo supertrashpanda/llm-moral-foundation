@@ -1,0 +1,29 @@
+model,label,alpha_humans,alpha_replaced,delta,ci_low,ci_high
+Ensemble without gpt,moral_rhetoric,0.595,0.628,0.033,-0.006,0.072
+Ensemble without gpt,care,0.674,0.728,0.054,0.022,0.084
+Ensemble without gpt,fairness,0.508,0.548,0.041,-0.021,0.096
+Ensemble without gpt,loyalty,0.459,0.409,-0.05,-0.162,0.068
+Ensemble without gpt,authority,0.401,0.466,0.064,0.008,0.114
+Ensemble without gpt,sanctity,0.356,0.37,0.014,-0.11,0.121
+Ensemble without gpt,foundations (mean),0.48,0.504,0.025,-0.013,0.059
+Ensemble without claude,moral_rhetoric,0.595,0.636,0.041,0.007,0.076
+Ensemble without claude,care,0.674,0.728,0.053,0.023,0.084
+Ensemble without claude,fairness,0.508,0.585,0.077,0.031,0.12
+Ensemble without claude,loyalty,0.459,0.431,-0.027,-0.121,0.067
+Ensemble without claude,authority,0.401,0.454,0.052,-0.005,0.107
+Ensemble without claude,sanctity,0.356,0.325,-0.031,-0.163,0.082
+Ensemble without claude,foundations (mean),0.48,0.505,0.025,-0.01,0.061
+Ensemble without gemma,moral_rhetoric,0.595,0.597,0.002,-0.043,0.047
+Ensemble without gemma,care,0.674,0.725,0.051,0.019,0.08
+Ensemble without gemma,fairness,0.508,0.569,0.061,0.006,0.112
+Ensemble without gemma,loyalty,0.459,0.423,-0.036,-0.157,0.073
+Ensemble without gemma,authority,0.401,0.446,0.045,-0.016,0.105
+Ensemble without gemma,sanctity,0.356,0.365,0.009,-0.117,0.118
+Ensemble without gemma,foundations (mean),0.48,0.506,0.026,-0.009,0.06
+Ensemble without qwen,moral_rhetoric,0.595,0.595,-0.0,-0.044,0.044
+Ensemble without qwen,care,0.674,0.719,0.045,0.011,0.079
+Ensemble without qwen,fairness,0.508,0.555,0.047,-0.017,0.099
+Ensemble without qwen,loyalty,0.459,0.447,-0.011,-0.104,0.075
+Ensemble without qwen,authority,0.401,0.447,0.046,-0.011,0.102
+Ensemble without qwen,sanctity,0.356,0.329,-0.027,-0.155,0.086
+Ensemble without qwen,foundations (mean),0.48,0.499,0.02,-0.017,0.053

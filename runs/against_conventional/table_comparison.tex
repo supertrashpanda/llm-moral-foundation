@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{Agreement with the human majority vote: existing computational measures and LLMs}
+\label{tab:comparison}
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{lcc}
+\toprule
+Label & eMFD & LLMs (range of 4) \\
+\midrule
+Moral rhetoric & 0.38 & 0.44--0.69 \\
+Care & 0.49 & 0.67--0.78 \\
+Fairness & 0.22 & 0.52--0.64 \\
+Loyalty & 0.18 & 0.28--0.41 \\
+Authority & 0.25 & 0.48--0.62 \\
+Sanctity & 0.02 & 0.34--0.55 \\
+\midrule
+Foundations (mean) & 0.23 & 0.47--0.55 \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+\begin{minipage}{0.95\linewidth}\footnotesize
+\textit{Note:} Krippendorff's $\alpha$ (nominal) with the human majority vote, $N = 250$ paragraphs. Continuous scores are converted to labels as follows (eMFD: best threshold, chosen after seeing the human labels). LLMs: range across the four models in the baseline condition (standard prompt, zero-shot). Details for each measure are in Appendix Tables X--X.
+\end{minipage}
+\end{table}

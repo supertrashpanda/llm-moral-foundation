@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{Share of paragraphs coded as present (\%), baseline condition}
+\label{tab:prevalence}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{2}{c}{Human} & \multicolumn{5}{c}{LLM} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-8}
+ & Coders (mean) & Majority vote & gpt-6-luna & Claude Haiku 5.5 & Gemma-4-31B-it & Qwen2.5-32B-Instruct & Ensemble \\
+\midrule
+Moral rhetoric & 52 & 50 & 49 & 40 & 59 & 58 & 54 \\
+Care & 28 & 27 & 29 & 32 & 36 & 36 & 34 \\
+Fairness & 17 & 16 & 17 & 14 & 18 & 20 & 16 \\
+Loyalty & 8 & 7 & 18 & 10 & 18 & 22 & 14 \\
+Authority & 19 & 16 & 17 & 12 & 17 & 22 & 15 \\
+Sanctity & 6 & 4 & 12 & 4 & 10 & 4 & 7 \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+\begin{minipage}{0.95\linewidth}\footnotesize
+\textit{Note:} $N = 250$ paragraphs. ``Coders (mean)'' is the mean share over the 3 human coders. LLM labels are from the baseline condition (standard prompt, zero-shot). The ensemble column is the mean over four majority-vote ensembles, each combining three of the four models.
+\end{minipage}
+\end{table}

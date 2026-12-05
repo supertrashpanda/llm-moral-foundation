@@ -1,0 +1,29 @@
+model,label,alpha_humans,alpha_replaced,delta,ci_low,ci_high
+gpt-6-luna,moral_rhetoric,0.595,0.609,0.014,-0.027,0.053
+gpt-6-luna,care,0.674,0.672,-0.003,-0.05,0.045
+gpt-6-luna,fairness,0.508,0.541,0.034,-0.031,0.088
+gpt-6-luna,loyalty,0.459,0.398,-0.061,-0.154,0.034
+gpt-6-luna,authority,0.401,0.424,0.023,-0.044,0.087
+gpt-6-luna,sanctity,0.356,0.316,-0.039,-0.151,0.059
+gpt-6-luna,foundations (mean),0.48,0.47,-0.009,-0.047,0.028
+Claude Haiku 5.5,moral_rhetoric,0.595,0.489,-0.106,-0.169,-0.042
+Claude Haiku 5.5,care,0.674,0.68,0.006,-0.039,0.049
+Claude Haiku 5.5,fairness,0.508,0.483,-0.025,-0.102,0.048
+Claude Haiku 5.5,loyalty,0.459,0.395,-0.064,-0.177,0.05
+Claude Haiku 5.5,authority,0.401,0.451,0.05,-0.014,0.108
+Claude Haiku 5.5,sanctity,0.356,0.369,0.014,-0.112,0.117
+Claude Haiku 5.5,foundations (mean),0.48,0.476,-0.004,-0.044,0.032
+Gemma-4-31B-it,moral_rhetoric,0.595,0.621,0.026,-0.016,0.065
+Gemma-4-31B-it,care,0.674,0.718,0.044,0.008,0.08
+Gemma-4-31B-it,fairness,0.508,0.541,0.033,-0.027,0.085
+Gemma-4-31B-it,loyalty,0.459,0.409,-0.05,-0.145,0.045
+Gemma-4-31B-it,authority,0.401,0.472,0.071,0.016,0.125
+Gemma-4-31B-it,sanctity,0.356,0.275,-0.081,-0.215,0.04
+Gemma-4-31B-it,foundations (mean),0.48,0.483,0.003,-0.036,0.04
+Qwen2.5-32B-Instruct,moral_rhetoric,0.595,0.609,0.014,-0.03,0.061
+Qwen2.5-32B-Instruct,care,0.674,0.685,0.01,-0.032,0.05
+Qwen2.5-32B-Instruct,fairness,0.508,0.515,0.007,-0.061,0.064
+Qwen2.5-32B-Instruct,loyalty,0.459,0.328,-0.131,-0.257,-0.002
+Qwen2.5-32B-Instruct,authority,0.401,0.425,0.024,-0.045,0.089
+Qwen2.5-32B-Instruct,sanctity,0.356,0.296,-0.06,-0.202,0.077
+Qwen2.5-32B-Instruct,foundations (mean),0.48,0.45,-0.03,-0.07,0.012

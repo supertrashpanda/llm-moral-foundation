@@ -1,0 +1,7 @@
+,Coders (mean),Majority vote,gpt-6-luna,Claude Haiku 5.5,Gemma-4-31B-it,Qwen2.5-32B-Instruct,Ensemble (mean of 4 3-model ensembles)
+moral_rhetoric,51.5,50.4,48.8,39.6,59.2,58.0,53.6
+care,27.7,26.8,28.8,31.6,35.6,35.6,33.6
+fairness,16.9,16.4,16.8,13.6,18.4,20.4,16.2
+loyalty,7.7,6.8,17.6,10.0,18.0,22.4,13.8
+authority,18.9,15.6,17.2,11.6,17.2,22.0,14.8
+sanctity,5.5,4.0,11.6,4.4,10.4,4.4,6.8
