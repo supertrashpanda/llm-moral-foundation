@@ -1,0 +1,44 @@
+\begin{table}[htbp]
+\centering
+\caption{Accuracy and F1 score by prompt condition, Qwen2.5-32B-Instruct}
+\label{tab:accuracy_f1_qwen25-32b-instruct}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccccc}
+\toprule
+ & & & \multicolumn{5}{c}{Moral foundations} \\
+\cmidrule(lr){4-8}
+Prompt & Shots & Moral rhetoric & Care & Fairness & Loyalty & Authority & Sanctity \\
+\midrule
+\multicolumn{8}{l}{\textit{Panel A: Accuracy}} \\
+Standard prompt & 0 & 0.84 & 0.86 & 0.86 & 0.82 & 0.84 & 0.95 \\
+ & 2 & 0.79 & 0.87 & 0.89 & 0.87 & 0.89 & 0.95 \\
+ & 5 & 0.78 & 0.87 & 0.89 & 0.84 & 0.88 & 0.94 \\
+\addlinespace
+Paraphrased & 0 & 0.83 & 0.86 & 0.86 & 0.84 & 0.83 & 0.96 \\
+ & 2 & 0.82 & 0.89 & 0.88 & 0.88 & 0.89 & 0.95 \\
+ & 5 & 0.75 & 0.85 & 0.87 & 0.81 & 0.88 & 0.95 \\
+\addlinespace
+Reverse labels & 0 & 0.83 & 0.86 & 0.88 & 0.84 & 0.85 & 0.96 \\
+ & 2 & 0.81 & 0.87 & 0.88 & 0.88 & 0.88 & 0.95 \\
+ & 5 & 0.82 & 0.87 & 0.88 & 0.85 & 0.88 & 0.94 \\
+\midrule
+\multicolumn{8}{l}{\textit{Panel B: F1 score}} \\
+Standard prompt & 0 & 0.86 & 0.78 & 0.63 & 0.38 & 0.57 & 0.38 \\
+ & 2 & 0.79 & 0.79 & 0.70 & 0.46 & 0.66 & 0.32 \\
+ & 5 & 0.81 & 0.80 & 0.65 & 0.42 & 0.58 & 0.30 \\
+\addlinespace
+Paraphrased & 0 & 0.84 & 0.78 & 0.63 & 0.41 & 0.55 & 0.44 \\
+ & 2 & 0.83 & 0.82 & 0.69 & 0.48 & 0.65 & 0.33 \\
+ & 5 & 0.80 & 0.78 & 0.64 & 0.37 & 0.57 & 0.32 \\
+\addlinespace
+Reverse labels & 0 & 0.83 & 0.77 & 0.64 & 0.40 & 0.59 & 0.42 \\
+ & 2 & 0.80 & 0.79 & 0.68 & 0.46 & 0.62 & 0.32 \\
+ & 5 & 0.84 & 0.80 & 0.67 & 0.41 & 0.56 & 0.30 \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+\begin{minipage}{0.95\linewidth}\footnotesize
+\textit{Note:} $N = 250$ paragraphs. The human majority vote serves as the reference. F1 is computed for the positive class. Model: Qwen2.5-32B-Instruct.
+\end{minipage}
+\end{table}

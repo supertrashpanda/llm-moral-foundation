@@ -1,0 +1,217 @@
+model,prompt,shots,label,accuracy,f1,n
+gpt-6-luna,main,0,moral_rhetoric,0.816,0.8145161290322581,250
+gpt-6-luna,main,0,care,0.868,0.762589928057554,250
+gpt-6-luna,main,0,fairness,0.9,0.6987951807228916,250
+gpt-6-luna,main,0,loyalty,0.868,0.45901639344262296,250
+gpt-6-luna,main,0,authority,0.872,0.6097560975609756,250
+gpt-6-luna,main,0,sanctity,0.908,0.41025641025641024,250
+gpt-6-luna,main,2,moral_rhetoric,0.816,0.8034188034188035,250
+gpt-6-luna,main,2,care,0.896,0.803030303030303,250
+gpt-6-luna,main,2,fairness,0.912,0.725,250
+gpt-6-luna,main,2,loyalty,0.888,0.46153846153846156,250
+gpt-6-luna,main,2,authority,0.896,0.6829268292682927,250
+gpt-6-luna,main,2,sanctity,0.92,0.4117647058823529,250
+gpt-6-luna,main,5,moral_rhetoric,0.82,0.810126582278481,250
+gpt-6-luna,main,5,care,0.872,0.7647058823529411,250
+gpt-6-luna,main,5,fairness,0.9,0.691358024691358,250
+gpt-6-luna,main,5,loyalty,0.872,0.4482758620689655,250
+gpt-6-luna,main,5,authority,0.868,0.611764705882353,250
+gpt-6-luna,main,5,sanctity,0.932,0.48484848484848486,250
+gpt-6-luna,paraphrase,0,moral_rhetoric,0.82,0.8235294117647058,250
+gpt-6-luna,paraphrase,0,care,0.868,0.7692307692307693,250
+gpt-6-luna,paraphrase,0,fairness,0.88,0.6341463414634146,250
+gpt-6-luna,paraphrase,0,loyalty,0.904,0.5,250
+gpt-6-luna,paraphrase,0,authority,0.88,0.6739130434782609,250
+gpt-6-luna,paraphrase,0,sanctity,0.88,0.34782608695652173,250
+gpt-6-luna,paraphrase,2,moral_rhetoric,0.808,0.808,250
+gpt-6-luna,paraphrase,2,care,0.876,0.7737226277372263,250
+gpt-6-luna,paraphrase,2,fairness,0.872,0.627906976744186,250
+gpt-6-luna,paraphrase,2,loyalty,0.904,0.52,250
+gpt-6-luna,paraphrase,2,authority,0.868,0.6373626373626373,250
+gpt-6-luna,paraphrase,2,sanctity,0.924,0.45714285714285713,250
+gpt-6-luna,paraphrase,5,moral_rhetoric,0.82,0.8235294117647058,250
+gpt-6-luna,paraphrase,5,care,0.86,0.7552447552447552,250
+gpt-6-luna,paraphrase,5,fairness,0.876,0.651685393258427,250
+gpt-6-luna,paraphrase,5,loyalty,0.892,0.49056603773584906,250
+gpt-6-luna,paraphrase,5,authority,0.852,0.5934065934065934,250
+gpt-6-luna,paraphrase,5,sanctity,0.916,0.43243243243243246,250
+gpt-6-luna,reverse,0,moral_rhetoric,0.816,0.823076923076923,250
+gpt-6-luna,reverse,0,care,0.88,0.8026315789473685,250
+gpt-6-luna,reverse,0,fairness,0.892,0.6666666666666666,250
+gpt-6-luna,reverse,0,loyalty,0.836,0.3492063492063492,250
+gpt-6-luna,reverse,0,authority,0.856,0.625,250
+gpt-6-luna,reverse,0,sanctity,0.904,0.4,250
+gpt-6-luna,reverse,2,moral_rhetoric,0.812,0.8226415094339623,250
+gpt-6-luna,reverse,2,care,0.848,0.759493670886076,250
+gpt-6-luna,reverse,2,fairness,0.9,0.7191011235955056,250
+gpt-6-luna,reverse,2,loyalty,0.812,0.37333333333333335,250
+gpt-6-luna,reverse,2,authority,0.832,0.6037735849056604,250
+gpt-6-luna,reverse,2,sanctity,0.92,0.4444444444444444,250
+gpt-6-luna,reverse,5,moral_rhetoric,0.8,0.8175182481751825,250
+gpt-6-luna,reverse,5,care,0.84,0.7590361445783133,250
+gpt-6-luna,reverse,5,fairness,0.884,0.6813186813186813,250
+gpt-6-luna,reverse,5,loyalty,0.8,0.375,250
+gpt-6-luna,reverse,5,authority,0.816,0.5818181818181818,250
+gpt-6-luna,reverse,5,sanctity,0.92,0.4444444444444444,250
+Claude Haiku 5.5,main,0,moral_rhetoric,0.724,0.6933333333333334,250
+Claude Haiku 5.5,main,0,care,0.872,0.7808219178082192,250
+Claude Haiku 5.5,main,0,fairness,0.876,0.5866666666666667,250
+Claude Haiku 5.5,main,0,loyalty,0.904,0.42857142857142855,250
+Claude Haiku 5.5,main,0,authority,0.904,0.6470588235294118,250
+Claude Haiku 5.5,main,0,sanctity,0.964,0.5714285714285714,250
+Claude Haiku 5.5,main,2,moral_rhetoric,0.728,0.6699029126213593,250
+Claude Haiku 5.5,main,2,care,0.86,0.7407407407407407,250
+Claude Haiku 5.5,main,2,fairness,0.892,0.5846153846153846,250
+Claude Haiku 5.5,main,2,loyalty,0.932,0.48484848484848486,250
+Claude Haiku 5.5,main,2,authority,0.864,0.5142857142857142,250
+Claude Haiku 5.5,main,2,sanctity,0.968,0.5555555555555556,250
+Claude Haiku 5.5,main,5,moral_rhetoric,0.748,0.7149321266968326,250
+Claude Haiku 5.5,main,5,care,0.868,0.7814569536423841,250
+Claude Haiku 5.5,main,5,fairness,0.848,0.5128205128205128,250
+Claude Haiku 5.5,main,5,loyalty,0.912,0.35294117647058826,250
+Claude Haiku 5.5,main,5,authority,0.892,0.6197183098591549,250
+Claude Haiku 5.5,main,5,sanctity,0.968,0.6,250
+Claude Haiku 5.5,paraphrase,0,moral_rhetoric,0.74,0.7257383966244726,250
+Claude Haiku 5.5,paraphrase,0,care,0.88,0.782608695652174,250
+Claude Haiku 5.5,paraphrase,0,fairness,0.836,0.5176470588235295,250
+Claude Haiku 5.5,paraphrase,0,loyalty,0.9,0.46808510638297873,250
+Claude Haiku 5.5,paraphrase,0,authority,0.884,0.6233766233766234,250
+Claude Haiku 5.5,paraphrase,0,sanctity,0.968,0.6,250
+Claude Haiku 5.5,paraphrase,2,moral_rhetoric,0.72,0.6698113207547169,250
+Claude Haiku 5.5,paraphrase,2,care,0.872,0.7538461538461538,250
+Claude Haiku 5.5,paraphrase,2,fairness,0.872,0.5555555555555556,250
+Claude Haiku 5.5,paraphrase,2,loyalty,0.924,0.42424242424242425,250
+Claude Haiku 5.5,paraphrase,2,authority,0.848,0.5,250
+Claude Haiku 5.5,paraphrase,2,sanctity,0.956,0.5217391304347826,250
+Claude Haiku 5.5,paraphrase,5,moral_rhetoric,0.748,0.7123287671232876,250
+Claude Haiku 5.5,paraphrase,5,care,0.896,0.8243243243243243,250
+Claude Haiku 5.5,paraphrase,5,fairness,0.848,0.5128205128205128,250
+Claude Haiku 5.5,paraphrase,5,loyalty,0.928,0.4,250
+Claude Haiku 5.5,paraphrase,5,authority,0.876,0.5866666666666667,250
+Claude Haiku 5.5,paraphrase,5,sanctity,0.956,0.56,250
+Claude Haiku 5.5,reverse,0,moral_rhetoric,0.712,0.7024793388429752,250
+Claude Haiku 5.5,reverse,0,care,0.876,0.802547770700637,250
+Claude Haiku 5.5,reverse,0,fairness,0.86,0.5679012345679012,250
+Claude Haiku 5.5,reverse,0,loyalty,0.852,0.39344262295081966,250
+Claude Haiku 5.5,reverse,0,authority,0.864,0.5853658536585366,250
+Claude Haiku 5.5,reverse,0,sanctity,0.94,0.4444444444444444,250
+Claude Haiku 5.5,reverse,2,moral_rhetoric,0.732,0.70995670995671,250
+Claude Haiku 5.5,reverse,2,care,0.832,0.7375,250
+Claude Haiku 5.5,reverse,2,fairness,0.884,0.6233766233766234,250
+Claude Haiku 5.5,reverse,2,loyalty,0.88,0.4642857142857143,250
+Claude Haiku 5.5,reverse,2,authority,0.832,0.5531914893617021,250
+Claude Haiku 5.5,reverse,2,sanctity,0.948,0.48,250
+Claude Haiku 5.5,reverse,5,moral_rhetoric,0.708,0.6866952789699571,250
+Claude Haiku 5.5,reverse,5,care,0.812,0.7314285714285714,250
+Claude Haiku 5.5,reverse,5,fairness,0.864,0.6136363636363636,250
+Claude Haiku 5.5,reverse,5,loyalty,0.864,0.43333333333333335,250
+Claude Haiku 5.5,reverse,5,authority,0.82,0.5794392523364486,250
+Claude Haiku 5.5,reverse,5,sanctity,0.928,0.4375,250
+Gemma-4-31B-it,main,0,moral_rhetoric,0.84,0.8540145985401459,250
+Gemma-4-31B-it,main,0,care,0.904,0.8461538461538461,250
+Gemma-4-31B-it,main,0,fairness,0.884,0.6666666666666666,250
+Gemma-4-31B-it,main,0,loyalty,0.872,0.4838709677419355,250
+Gemma-4-31B-it,main,0,authority,0.896,0.6829268292682927,250
+Gemma-4-31B-it,main,0,sanctity,0.912,0.3888888888888889,250
+Gemma-4-31B-it,main,2,moral_rhetoric,0.832,0.8409090909090909,250
+Gemma-4-31B-it,main,2,care,0.896,0.8243243243243243,250
+Gemma-4-31B-it,main,2,fairness,0.884,0.6881720430107527,250
+Gemma-4-31B-it,main,2,loyalty,0.86,0.4444444444444444,250
+Gemma-4-31B-it,main,2,authority,0.868,0.6292134831460674,250
+Gemma-4-31B-it,main,2,sanctity,0.912,0.3888888888888889,250
+Gemma-4-31B-it,main,5,moral_rhetoric,0.804,0.8292682926829268,250
+Gemma-4-31B-it,main,5,care,0.88,0.8125,250
+Gemma-4-31B-it,main,5,fairness,0.888,0.7142857142857143,250
+Gemma-4-31B-it,main,5,loyalty,0.808,0.4,250
+Gemma-4-31B-it,main,5,authority,0.84,0.5833333333333334,250
+Gemma-4-31B-it,main,5,sanctity,0.892,0.37209302325581395,250
+Gemma-4-31B-it,paraphrase,0,moral_rhetoric,0.824,0.8382352941176471,250
+Gemma-4-31B-it,paraphrase,0,care,0.9,0.8344370860927153,250
+Gemma-4-31B-it,paraphrase,0,fairness,0.88,0.6666666666666666,250
+Gemma-4-31B-it,paraphrase,0,loyalty,0.872,0.4666666666666667,250
+Gemma-4-31B-it,paraphrase,0,authority,0.884,0.6588235294117647,250
+Gemma-4-31B-it,paraphrase,0,sanctity,0.908,0.3783783783783784,250
+Gemma-4-31B-it,paraphrase,2,moral_rhetoric,0.824,0.8333333333333334,250
+Gemma-4-31B-it,paraphrase,2,care,0.884,0.8027210884353742,250
+Gemma-4-31B-it,paraphrase,2,fairness,0.876,0.6666666666666666,250
+Gemma-4-31B-it,paraphrase,2,loyalty,0.856,0.4375,250
+Gemma-4-31B-it,paraphrase,2,authority,0.868,0.6451612903225806,250
+Gemma-4-31B-it,paraphrase,2,sanctity,0.912,0.3888888888888889,250
+Gemma-4-31B-it,paraphrase,5,moral_rhetoric,0.8,0.8287671232876712,250
+Gemma-4-31B-it,paraphrase,5,care,0.852,0.7784431137724551,250
+Gemma-4-31B-it,paraphrase,5,fairness,0.88,0.6938775510204082,250
+Gemma-4-31B-it,paraphrase,5,loyalty,0.808,0.4,250
+Gemma-4-31B-it,paraphrase,5,authority,0.836,0.6019417475728155,250
+Gemma-4-31B-it,paraphrase,5,sanctity,0.876,0.3404255319148936,250
+Gemma-4-31B-it,reverse,0,moral_rhetoric,0.82,0.8249027237354085,250
+Gemma-4-31B-it,reverse,0,care,0.868,0.7785234899328859,250
+Gemma-4-31B-it,reverse,0,fairness,0.88,0.6739130434782609,250
+Gemma-4-31B-it,reverse,0,loyalty,0.864,0.45161290322580644,250
+Gemma-4-31B-it,reverse,0,authority,0.896,0.6829268292682927,250
+Gemma-4-31B-it,reverse,0,sanctity,0.884,0.32558139534883723,250
+Gemma-4-31B-it,reverse,2,moral_rhetoric,0.808,0.8110236220472441,250
+Gemma-4-31B-it,reverse,2,care,0.86,0.7619047619047619,250
+Gemma-4-31B-it,reverse,2,fairness,0.872,0.6666666666666666,250
+Gemma-4-31B-it,reverse,2,loyalty,0.824,0.42105263157894735,250
+Gemma-4-31B-it,reverse,2,authority,0.852,0.6542056074766355,250
+Gemma-4-31B-it,reverse,2,sanctity,0.864,0.32,250
+Gemma-4-31B-it,reverse,5,moral_rhetoric,0.824,0.8394160583941606,250
+Gemma-4-31B-it,reverse,5,care,0.848,0.7682926829268293,250
+Gemma-4-31B-it,reverse,5,fairness,0.876,0.6868686868686869,250
+Gemma-4-31B-it,reverse,5,loyalty,0.756,0.34408602150537637,250
+Gemma-4-31B-it,reverse,5,authority,0.82,0.6017699115044248,250
+Gemma-4-31B-it,reverse,5,sanctity,0.856,0.3076923076923077,250
+Qwen2.5-32B-Instruct,main,0,moral_rhetoric,0.844,0.8560885608856088,250
+Qwen2.5-32B-Instruct,main,0,care,0.864,0.782051282051282,250
+Qwen2.5-32B-Instruct,main,0,fairness,0.864,0.6304347826086957,250
+Qwen2.5-32B-Instruct,main,0,loyalty,0.82,0.3835616438356164,250
+Qwen2.5-32B-Instruct,main,0,authority,0.84,0.574468085106383,250
+Qwen2.5-32B-Instruct,main,0,sanctity,0.948,0.38095238095238093,250
+Qwen2.5-32B-Instruct,main,2,moral_rhetoric,0.792,0.7886178861788617,250
+Qwen2.5-32B-Instruct,main,2,care,0.872,0.7894736842105263,250
+Qwen2.5-32B-Instruct,main,2,fairness,0.888,0.7021276595744681,250
+Qwen2.5-32B-Instruct,main,2,loyalty,0.868,0.45901639344262296,250
+Qwen2.5-32B-Instruct,main,2,authority,0.892,0.6582278481012658,250
+Qwen2.5-32B-Instruct,main,2,sanctity,0.948,0.3157894736842105,250
+Qwen2.5-32B-Instruct,main,5,moral_rhetoric,0.776,0.8145695364238411,250
+Qwen2.5-32B-Instruct,main,5,care,0.868,0.7950310559006211,250
+Qwen2.5-32B-Instruct,main,5,fairness,0.888,0.65,250
+Qwen2.5-32B-Instruct,main,5,loyalty,0.844,0.417910447761194,250
+Qwen2.5-32B-Instruct,main,5,authority,0.88,0.5833333333333334,250
+Qwen2.5-32B-Instruct,main,5,sanctity,0.944,0.3,250
+Qwen2.5-32B-Instruct,paraphrase,0,moral_rhetoric,0.828,0.8447653429602888,250
+Qwen2.5-32B-Instruct,paraphrase,0,care,0.86,0.7770700636942676,250
+Qwen2.5-32B-Instruct,paraphrase,0,fairness,0.856,0.6326530612244898,250
+Qwen2.5-32B-Instruct,paraphrase,0,loyalty,0.84,0.4117647058823529,250
+Qwen2.5-32B-Instruct,paraphrase,0,authority,0.832,0.5531914893617021,250
+Qwen2.5-32B-Instruct,paraphrase,0,sanctity,0.96,0.4444444444444444,250
+Qwen2.5-32B-Instruct,paraphrase,2,moral_rhetoric,0.82,0.8262548262548263,250
+Qwen2.5-32B-Instruct,paraphrase,2,care,0.888,0.8181818181818182,250
+Qwen2.5-32B-Instruct,paraphrase,2,fairness,0.884,0.6947368421052632,250
+Qwen2.5-32B-Instruct,paraphrase,2,loyalty,0.88,0.4827586206896552,250
+Qwen2.5-32B-Instruct,paraphrase,2,authority,0.892,0.6493506493506493,250
+Qwen2.5-32B-Instruct,paraphrase,2,sanctity,0.952,0.3333333333333333,250
+Qwen2.5-32B-Instruct,paraphrase,5,moral_rhetoric,0.752,0.7987012987012987,250
+Qwen2.5-32B-Instruct,paraphrase,5,care,0.852,0.7757575757575758,250
+Qwen2.5-32B-Instruct,paraphrase,5,fairness,0.868,0.6373626373626373,250
+Qwen2.5-32B-Instruct,paraphrase,5,loyalty,0.812,0.37333333333333335,250
+Qwen2.5-32B-Instruct,paraphrase,5,authority,0.88,0.5714285714285714,250
+Qwen2.5-32B-Instruct,paraphrase,5,sanctity,0.948,0.3157894736842105,250
+Qwen2.5-32B-Instruct,reverse,0,moral_rhetoric,0.832,0.832,250
+Qwen2.5-32B-Instruct,reverse,0,care,0.856,0.7721518987341772,250
+Qwen2.5-32B-Instruct,reverse,0,fairness,0.876,0.6436781609195402,250
+Qwen2.5-32B-Instruct,reverse,0,loyalty,0.844,0.4,250
+Qwen2.5-32B-Instruct,reverse,0,authority,0.852,0.5934065934065934,250
+Qwen2.5-32B-Instruct,reverse,0,sanctity,0.956,0.42105263157894735,250
+Qwen2.5-32B-Instruct,reverse,2,moral_rhetoric,0.808,0.8,250
+Qwen2.5-32B-Instruct,reverse,2,care,0.872,0.7894736842105263,250
+Qwen2.5-32B-Instruct,reverse,2,fairness,0.88,0.6808510638297872,250
+Qwen2.5-32B-Instruct,reverse,2,loyalty,0.876,0.45614035087719296,250
+Qwen2.5-32B-Instruct,reverse,2,authority,0.876,0.6172839506172839,250
+Qwen2.5-32B-Instruct,reverse,2,sanctity,0.948,0.3157894736842105,250
+Qwen2.5-32B-Instruct,reverse,5,moral_rhetoric,0.82,0.8363636363636363,250
+Qwen2.5-32B-Instruct,reverse,5,care,0.872,0.8048780487804879,250
+Qwen2.5-32B-Instruct,reverse,5,fairness,0.884,0.6666666666666666,250
+Qwen2.5-32B-Instruct,reverse,5,loyalty,0.852,0.4126984126984127,250
+Qwen2.5-32B-Instruct,reverse,5,authority,0.88,0.5588235294117647,250
+Qwen2.5-32B-Instruct,reverse,5,sanctity,0.944,0.3,250

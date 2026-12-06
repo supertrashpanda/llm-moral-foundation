@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\caption{Accuracy and F1 score against the human majority vote, baseline condition}
+\label{tab:accuracy_f1}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccc}
+\toprule
+ & & \multicolumn{5}{c}{Moral foundations} & \\
+\cmidrule(lr){3-7}
+Model & Moral rhetoric & Care & Fairness & Loyalty & Authority & Sanctity & Foundations (mean) \\
+\midrule
+\multicolumn{8}{l}{\textit{Panel A: Accuracy}} \\
+GPT-6 Luna & 0.82 & 0.87 & 0.90 & 0.87 & 0.87 & 0.91 & 0.88 \\
+Claude Haiku 5.5 & 0.72 & 0.87 & 0.88 & 0.90 & 0.90 & 0.96 & 0.90 \\
+Gemma-4-31B-it & 0.84 & 0.90 & 0.88 & 0.87 & 0.90 & 0.91 & 0.89 \\
+Qwen2.5-32B-Instruct & 0.84 & 0.86 & 0.86 & 0.82 & 0.84 & 0.95 & 0.87 \\
+Ensemble (mean of 4) & 0.83 & 0.90 & 0.91 & 0.90 & 0.89 & 0.95 & 0.91 \\
+\midrule
+\multicolumn{8}{l}{\textit{Panel B: F1 score}} \\
+GPT-6 Luna & 0.81 & 0.76 & 0.70 & 0.46 & 0.61 & 0.41 & 0.59 \\
+Claude Haiku 5.5 & 0.69 & 0.78 & 0.59 & 0.43 & 0.65 & 0.57 & 0.60 \\
+Gemma-4-31B-it & 0.85 & 0.85 & 0.67 & 0.48 & 0.68 & 0.39 & 0.61 \\
+Qwen2.5-32B-Instruct & 0.86 & 0.78 & 0.63 & 0.38 & 0.57 & 0.38 & 0.55 \\
+Ensemble (mean of 4) & 0.83 & 0.83 & 0.72 & 0.50 & 0.64 & 0.52 & 0.65 \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+\begin{minipage}{0.95\linewidth}\footnotesize
+\textit{Note:} $N = 250$ paragraphs, baseline condition (standard prompt, zero-shot). The human majority vote serves as the reference. F1 is computed for the positive class. Foundations (mean) is the unweighted mean over the five foundations. The ensemble row is the mean over four majority-vote ensembles, each combining three of the four models.
+\end{minipage}
+\end{table}

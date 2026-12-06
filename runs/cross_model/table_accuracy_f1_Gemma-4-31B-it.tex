@@ -1,0 +1,44 @@
+\begin{table}[htbp]
+\centering
+\caption{Accuracy and F1 score by prompt condition, Gemma-4-31B-it}
+\label{tab:accuracy_f1_gemma-4-31b-it}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccccc}
+\toprule
+ & & & \multicolumn{5}{c}{Moral foundations} \\
+\cmidrule(lr){4-8}
+Prompt & Shots & Moral rhetoric & Care & Fairness & Loyalty & Authority & Sanctity \\
+\midrule
+\multicolumn{8}{l}{\textit{Panel A: Accuracy}} \\
+Standard prompt & 0 & 0.84 & 0.90 & 0.88 & 0.87 & 0.90 & 0.91 \\
+ & 2 & 0.83 & 0.90 & 0.88 & 0.86 & 0.87 & 0.91 \\
+ & 5 & 0.80 & 0.88 & 0.89 & 0.81 & 0.84 & 0.89 \\
+\addlinespace
+Paraphrased & 0 & 0.82 & 0.90 & 0.88 & 0.87 & 0.88 & 0.91 \\
+ & 2 & 0.82 & 0.88 & 0.88 & 0.86 & 0.87 & 0.91 \\
+ & 5 & 0.80 & 0.85 & 0.88 & 0.81 & 0.84 & 0.88 \\
+\addlinespace
+Reverse labels & 0 & 0.82 & 0.87 & 0.88 & 0.86 & 0.90 & 0.88 \\
+ & 2 & 0.81 & 0.86 & 0.87 & 0.82 & 0.85 & 0.86 \\
+ & 5 & 0.82 & 0.85 & 0.88 & 0.76 & 0.82 & 0.86 \\
+\midrule
+\multicolumn{8}{l}{\textit{Panel B: F1 score}} \\
+Standard prompt & 0 & 0.85 & 0.85 & 0.67 & 0.48 & 0.68 & 0.39 \\
+ & 2 & 0.84 & 0.82 & 0.69 & 0.44 & 0.63 & 0.39 \\
+ & 5 & 0.83 & 0.81 & 0.71 & 0.40 & 0.58 & 0.37 \\
+\addlinespace
+Paraphrased & 0 & 0.84 & 0.83 & 0.67 & 0.47 & 0.66 & 0.38 \\
+ & 2 & 0.83 & 0.80 & 0.67 & 0.44 & 0.65 & 0.39 \\
+ & 5 & 0.83 & 0.78 & 0.69 & 0.40 & 0.60 & 0.34 \\
+\addlinespace
+Reverse labels & 0 & 0.82 & 0.78 & 0.67 & 0.45 & 0.68 & 0.33 \\
+ & 2 & 0.81 & 0.76 & 0.67 & 0.42 & 0.65 & 0.32 \\
+ & 5 & 0.84 & 0.77 & 0.69 & 0.34 & 0.60 & 0.31 \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+\begin{minipage}{0.95\linewidth}\footnotesize
+\textit{Note:} $N = 250$ paragraphs. The human majority vote serves as the reference. F1 is computed for the positive class. Model: Gemma-4-31B-it.
+\end{minipage}
+\end{table}
