@@ -2,13 +2,13 @@
 
 ### 1. Strengthen the validation
 
-- **Coder independence.** Re-estimate the main results using only the coders who did not consult an LLM during coding, to check that the human labels are independent of the models.
 - **Expert adjudication.** Have a domain expert adjudicate disagreements between the LLM labels and the human majority vote, blind to the source of each label, as evidence of semantic validity.
 - **Known-groups validity.** Test validity using speech types whose expected moral content does not depend on Moral Foundations Theory. For example, procedural speeches should contain little moral rhetoric, and tributes should more often invoke care.
+- **Alternative metrics.** Compute PABAK.
 
 ### 2. Extend the comparison with existing computational measures
 
-Add the MFD 2.0 dictionary and the pretrained classifiers Mformer and MoralBERT to the eMFD comparison, to test how well tools built on social-media text transfer to legislative speech.
+Add the pretrained classifiers Mformer and MoralBERT to the eMFD comparison, to test how well tools built on social-media text transfer to legislative speech.
 
 ### 3. Downstream analysis
 
