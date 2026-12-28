@@ -1,3 +1,58 @@
+## How to run this repo
+
+This repo codes congressional speech paragraphs for moral rhetoric and the five moral foundations with four LLMs, and compares the results with three human coders and the eMFD dictionary. The test set is `data/test_full.csv` (250 paragraphs, three coders). Results from all four models are already saved in `runs/`, so you can skip step 1 and go straight to step 2 if you only want the tables and figures.
+
+### Setup
+
+```bash
+pip install openai anthropic pandas tqdm krippendorff scikit-learn matplotlib python-dotenv
+```
+
+API keys: put `OPENAI_API_KEY=...` and `ANTHROPIC_API_KEY=...` in a `.env` file in this folder. **Never commit `.env`** (it is already in `.gitignore`).
+
+### 1. Code the paragraphs with an LLM
+
+Each model has one script, `run_grid_<model>.py`. The prompt (codebook) is in `prompt/` and is shared by all four models. Results are saved to `runs/<model>/`, one CSV per condition.
+
+**GPT and Claude (API, costs money).** In a notebook or Python, from this folder:
+
+```python
+from run_grid_openai import *        # or: from run_grid_claude import *
+v = load_validation()
+run_cell(v, "main", 0)                       # baseline only: main prompt, 0-shot
+run_grid(v, examples=load_examples())        # all 9 conditions (3 prompts x 0/2/5 shots)
+```
+
+`llm_moral_coding_main.ipynb` does the same for GPT step by step.
+
+**Gemma and Qwen (open models, run on Roar).** These need a GPU and a vLLM server. The Slurm scripts start the server and then call the starter script:
+
+```bash
+sbatch run_job_gemma.sh      # Gemma
+sbatch run_job.sh            # Qwen
+```
+
+The job scripts run a 5-paragraph test (`python gemma_starter.py test`). For the full run, remove `test` from the last `python` line. The paths in the job scripts point to Yunfan's Roar folder; change them to yours.
+
+### 2. Make the tables and figures (no API key needed)
+
+Run these after step 1, in this order:
+
+| Step | What it does | How to run |
+|---|---|---|
+| Per-model tables | Table 1 (baseline vs. humans) and Table 2 (each condition vs. baseline) for one model | `python make_tables.py runs/gpt-6-luna` |
+| Ensembles | Four 3-model majority-vote ensembles, each leaving one model out | `python make_ensembles.py` |
+| Cross-model analysis | Agreement with human coders, coder-replacement test, cross-model agreement, Figures 3 and 4 | open `cross_model.ipynb` and run all cells |
+| Dictionary comparison | eMFD vs. humans vs. LLMs (Mformer and MoralBERT can be added here) | open `against_conventional.ipynb` and run all cells |
+
+Outputs go to `runs/<model>/`, `runs/ensemble/`, `runs/cross_model/` and `runs/against_conventional/`.
+
+### Main settings
+
+- **Baseline condition**: main prompt, 0-shot. The other 8 conditions are robustness checks.
+- **Deterministic output**: temperature 0, seed 502 where the API supports it.
+- **Labels**: `1 = present`, `0 = absent`. The "reverse" prompt asks the model to flip the codes, and the script flips them back, so every file uses the same scale.
+
 ## Next steps
 
 ### 1. Strengthen the validation
