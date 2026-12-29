@@ -266,3 +266,47 @@ def run_grid(validation, cells=None, examples=None):
     """Run several cells (default: all 9) and stack the results."""
     cells = cells or [(v, k) for v in VARIANTS for k in SHOTS]
     return pd.concat([run_cell(validation, v, k, examples) for v, k in cells], ignore_index=True)
+
+
+def run_corpus(path, out_dir=None, chunk=500):
+    """Code a new dataset (CSV with para_id and text) with the baseline cell only: main prompt, 0-shot.
+
+    Saves every `chunk` paragraphs to out_dir/parts/, so an interrupted run loses at most one chunk.
+    Run it again with the same arguments to resume: paragraphs already coded are skipped, and
+    paragraphs that ended in an API error are tried again. Never writes to OUT_DIR (the
+    validation results). The combined result is out_dir/main_0shot_corpus.csv.
+    """
+    out_dir = out_dir or f"runs/corpus/{MODEL}"
+    parts_dir = f"{out_dir}/parts"
+    os.makedirs(parts_dir, exist_ok=True)
+    data = pd.read_csv(path)
+    if data["para_id"].duplicated().any():
+        raise ValueError("para_id must be unique")
+
+    def saved():
+        files = sorted(f for f in os.listdir(parts_dir) if f.endswith(".csv"))
+        if not files:
+            return pd.DataFrame(columns=["para_id", "problem"])
+        done = pd.concat([pd.read_csv(f"{parts_dir}/{f}") for f in files], ignore_index=True)
+        done = done.drop_duplicates("para_id", keep="last")   # a retried paragraph keeps its newest result
+        if "problem" not in done:
+            done["problem"] = None
+        return done
+
+    done = saved()
+    ok = set(done.loc[done["problem"].ne("api_error"), "para_id"])
+    todo = data[~data["para_id"].isin(ok)]
+    print(f"{len(data)} paragraphs: {len(ok)} already coded, {len(todo)} to code")
+
+    n_files = len([f for f in os.listdir(parts_dir) if f.endswith(".csv")])
+    for i, start in enumerate(range(0, len(todo), chunk)):
+        pred = run_cell(todo.iloc[start:start + chunk], "main", 0, save=False)
+        pred.to_csv(f"{parts_dir}/part_{n_files + i:05d}.csv", index=False)
+
+    result = saved()
+    result = result.set_index("para_id").loc[data["para_id"]].reset_index()   # input order
+    result.to_csv(f"{out_dir}/main_0shot_corpus.csv", index=False)
+    n_err = int(result["problem"].eq("api_error").sum())
+    print(f"saved {len(result)} rows to {out_dir}/main_0shot_corpus.csv"
+          + (f"; {n_err} API errors, run again to retry them" if n_err else ""))
+    return result

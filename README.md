@@ -34,6 +34,23 @@ sbatch run_job.sh            # Qwen
 
 The job scripts run a 5-paragraph test (`python gemma_starter.py test`). For the full run, remove `test` from the last `python` line. The paths in the job scripts point to Yunfan's Roar folder; change them to yours.
 
+### Coding a new dataset (e.g. the full corpus)
+
+Use `run_corpus` instead of `run_grid`. It only runs the baseline condition (main prompt, 0-shot), saves every 500 paragraphs, and writes to its own folder (`runs/corpus/<model>/` by default), so the validation results are never overwritten. The input CSV needs two columns: `para_id` (unique) and `text`.
+
+```python
+from run_grid_openai import *        # or run_grid_claude / run_grid_gemma / run_grid_qwen
+run_corpus("data/full_corpus.csv")
+```
+
+For Gemma and Qwen on Roar, change the last `python` line of the job script to
+
+```bash
+python gemma_starter.py full data/full_corpus.csv      # or qwen_starter.py
+```
+
+and give the job more time (`#SBATCH --time`). If a run stops (time limit, API error, crash), run the same command again: it skips paragraphs already coded and retries the ones that failed. The combined result is `runs/corpus/<model>/main_0shot_corpus.csv`.
+
 ### 2. Make the tables and figures (no API key needed)
 
 Run these after step 1, in this order:
